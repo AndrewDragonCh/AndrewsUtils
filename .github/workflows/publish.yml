@@ -1,7 +1,7 @@
 name: Publish
 on:
   workflow_run:
-    workflows: [CI]
+    workflows: [CodeQL]
     branches: [master]
     types: [completed]
 
