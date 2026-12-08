@@ -1,10 +1,11 @@
 {
   "name": "@andrewdragon/utils",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "repository": {
     "type": "git",
     "url": "https://github.com/AndrewDragonCh/AndrewsUtils"
   },
+  "sideEffects": false,
   "description": "My own utils for my own use",
   "main": "dist/index.js",
   "module": "dist/index.mjs",
