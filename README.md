@@ -9,6 +9,10 @@ npm i @andrewdragon/utils
 ```
 
 ```bash
+yarn add @andrewdragon/utils
+```
+
+```bash
 pnpm i @andrewdragon/utils
 ```
 

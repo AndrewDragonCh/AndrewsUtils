@@ -1,0 +1,10 @@
+minimumReleaseAgeExclude:
+  - '@yuku-toolchain/darwin-arm64@0.30.1'
+  - '@yuku-toolchain/darwin-x64@0.30.1'
+  - '@yuku-toolchain/linux-arm64@0.30.1'
+  - '@yuku-toolchain/linux-x64@0.30.1'
+  - '@yuku-toolchain/win32-arm64@0.30.1'
+  - '@yuku-toolchain/win32-x64@0.30.1'
+  - rolldown-plugin-dts@0.30.5
+  - tsdown@0.23.9
+  - yuku@0.30.1
