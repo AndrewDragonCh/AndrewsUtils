@@ -6,6 +6,7 @@
     "url": "https://github.com/AndrewDragonCh/AndrewsUtils"
   },
   "sideEffects": false,
+  "type": "module",
   "description": "My own utils for my own use",
   "main": "dist/index.js",
   "module": "dist/index.mjs",
